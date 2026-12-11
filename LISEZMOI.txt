@@ -1,0 +1,19 @@
+SITE ZENITH COMPANY
+
+Voir le site : décompressez le dossier puis ouvrez index.html.
+Mettre en ligne : copiez tout le contenu à la racine de l'hébergement.
+
+Pages     index, entreprise, expertises, realisations, contact
+          + 7 pages service-*.html
+Textes    js/i18n.js    (FR et EN ; ils remplacent le texte du HTML au chargement)
+Réseaux   js/config.js  (METTRE ICI VOS ADRESSES Facebook, X, YouTube, LinkedIn)
+Style     css/style.css (couleurs et tailles de texte au début, dans :root)
+Images    assets/img/
+
+Loader : affiché à la première page de chaque visite seulement.
+Formulaire : ouvre la messagerie du visiteur (aucun serveur nécessaire).
+
+AVANT PUBLICATION
+- Acheter les licences des photos de banque d'images (filigrane Dreamstime visible
+  sur p-engineer-phone.jpg ; vérifier aussi les autres photos p-*.jpg).
+- Valider les textes ajoutés (pages services, démarche de travail, questions fréquentes).
